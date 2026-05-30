@@ -1,0 +1,85 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+}
+
+#game-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+#player-board, #ai-board {
+    border: 2px solid #333;
+    padding: 10px;
+    background-color: #fff;
+    width: 80%;
+    max-width: 600px;
+}
+
+#player-organs, #ai-organs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#manoJugador, #manoIA {
+    border: 2px solid #333;
+    padding: 10px;
+    background-color: #fff;
+    width: 80%;
+    max-width: 600px;
+}
+
+#mano-jugador-cards, #mano-ia-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.card {
+    width: 100px;
+    height: 140px;
+    background-size: cover;
+    background-position: center;
+    border: 1px solid #000;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card.flipped {
+    background-image: url('assets/reverso/reverso.png');
+}
+
+#messages {
+    height: 50px;
+    background-color: #eee;
+    border: 1px solid #333;
+    padding: 10px;
+    width: 80%;
+    max-width: 600px;
+}
+
+#end-turn {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#end-turn:hover {
+    background-color: #45a049;
+}
